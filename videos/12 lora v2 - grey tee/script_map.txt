@@ -1,0 +1,16 @@
+LoRA GREY v2 - clip map (revised script 2026-11-16; grey tee, red-lit desk; same first frame; mic stays in one hand; no counting; no on-screen text)
+
+clip_01  5 s  Every engineer who's touched AI has seen the word LoRA.   (reused from lora grey)
+clip_02  5 s  It's how you fine-tune a huge model on one GPU.   (reused)
+clip_03  5 s  It rests on one idea, and most engineers can't say what it is.   (reused)
+clip_04  7 s  Here's how it works. A model is a huge table of numbers. Teaching it something new normally means changing every single one.   (new)
+clip_05  6 s  LoRA says don't touch the table. Write a few numbers down the side, a few along the top, and multiply.   (new)
+clip_06  5 s  Down the side, one and two. Along the top, three and four.   (new)
+clip_07  6 s  One times three, one times four, two times three, two times four. Three, four, six, eight.   (new)
+clip_08  7 s  Four numbers filled the whole table. At full size, a couple of thousand numbers do the work of a million. That's LoRA.   (new)
+clip_09  6 s  The scary-looking formulas in these papers break down like this, into a tiny example you can do by hand.   (reused)
+clip_10  5 s  That's how they're taught on fanout. Curated, mapped, and complete.   (reused)
+
+Stitched A-roll: lora_grey_v2_aroll_stitched.mp4
+Each clip trimmed to speech (0.12 s pad in, 0.22 s pad out), re-encoded uniformly (libx264 crf 16, 24 fps, AAC), concatenated.
+Cut points (s): 4.13, 8.42, 12.67, 19.07, 24.11, 27.86, 33.42, 39.98, 45.27

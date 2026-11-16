@@ -1,0 +1,17 @@
+Attention MAN - clip map (ginger, glass office; same first frame for all clips; mic stays in one hand; energetic hook; fast pace; no finger counting; no on-screen text; small round mic described)
+
+clip_01  6 s  Every software engineer knows the paper behind modern AI: Attention Is All You Need.   (take b; take a said 'pay')
+clip_02  5 s  It has one line of math at its core, and most engineers don't get it.
+clip_03  7 s  Here's how it works. When an AI model reads your sentence, each word looks at the other words to figure out what it means.
+clip_04  6 s  Take one word looking at two others. It decides the second one matters three times more than the first.
+clip_05  6 s  That's three parts to one. So out of four parts, a quarter and three quarters.   (take e; takes a and b failed at OpenRouter, take c had captions)
+clip_06  4 s  Those two words hold the values four and eight.
+clip_07  6 s  A quarter of four is one. Three quarters of eight is six. One plus six is seven.
+clip_08  5 s  So the word that was looking now holds seven. That's attention.   (take e; take a said 'That's a deal' with captions, b dropped 'attention', c had captions)
+clip_09  6 s  The scary-looking formulas in these papers break down like this, into a tiny example you can do by hand.
+clip_10  4 s  That's how they're taught on fanout.
+
+Rejected takes in "rejected takes/". Stitched A-roll: attention_man_aroll_stitched.mp4
+Each clip trimmed to speech (0.12 s pad in, 0.22 s pad out), re-encoded uniformly (libx264 crf 16, 24 fps, AAC), concatenated.
+Cut points (s): 5.33, 9.21, 15.57, 21.03, 26.11, 29.40, 34.82, 38.78, 43.95
+Note: this presenter's retakes tend to add burned-in captions; putting 'NO CAPTIONS. NO SUBTITLES. NO WORDS ON SCREEN.' at the very start of the prompt fixed it.

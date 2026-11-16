@@ -1,0 +1,13 @@
+{
+ "frame": "first_frame.webp",
+ "outdir": "takes",
+ "common": "Vertical handheld UGC selfie video, continuous single take. The same woman as the first frame: long dark wavy hair, glasses pushed up on her head, red cardigan over a white ribbed tank top, gold hoop earrings, thin gold necklace, holding a DJI wireless mic with a grey fluffy windscreen up near her chin in the same hand as in the first frame, living room with a fireplace video playing on the TV and a warm paper floor lamp behind her. Soft window light on her face, warm lamp glow behind, natural skin texture, slightly muted real-phone colors, background slightly out of focus. STRICT RULE: the mic stays in the same hand for the entire clip, exactly as in the first frame; it is never passed to the other hand, never put down, never switched. Only the other, free hand gestures. She looks straight into the phone lens and says: {LINE} {DIRECTION} A silent half-second pause before the first word and a quiet half-second after the last word. Her free hand, which starts pointing toward the lens in the foreground, pulls back and gestures at chest height and hits the stressed words, open palm to camera, never covering her face. Camera is a phone held at arm's length: slight natural shake and drift, subtle breathing movement, no zoom, no cuts. Lip sync must match the spoken words exactly. Clear close voice from the mic, quiet room tone, no music, no fillers, not a presenter read, slightly imperfect like a real voice memo, female voice.",
+ "clips": [
+  {
+   "name": "clip_01_c",
+   "line": "\"If you're an engineer scrolling reels before bed, this is for you.\"",
+   "dur": 5,
+   "direction": "Delivery: sneaky, conspiratorial, a hushed secretive whisper-talk, quick and crisp, like she is letting you in on something nobody else knows and does not want anyone nearby to hear. She leans in closer to the lens with a sly smile, eyes narrow slightly, her pointing hand taps toward the lens on 'this is for you', then eyebrows up. Still hushed but every word clear. The mic hand does not move at all: the mic stays held up near her chin in the same hand from the first frame to the last frame, and only the other hand, the one that is pointing at the start, moves."
+  }
+ ]
+}

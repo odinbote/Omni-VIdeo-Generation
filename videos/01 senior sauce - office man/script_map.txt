@@ -1,0 +1,18 @@
+Senior sauce - clip map (presenter: ginger, office, same first frame for all clips; mic never changes hands)
+Approved hook: clip_01.mp4 = clip_01_trial_v2_whisper.mp4
+
+clip_01  8 s  I'm about to reveal some sauce for engineers that's not out there. This is all you need to know to actually become a senior engineer.   (hushed, sneaky)
+clip_02  8 s  I searched YouTube. I read a bunch of blogs. I even asked a few senior engineers. And I found out what you actually need to learn.   (starts hushed, opens up)
+clip_03  6 s  One. System design. That's how apps like Netflix and Uber handle millions of people.
+clip_04  5 s  Two. The math behind machine learning, starting from the very basics.
+clip_05  6 s  Three. The famous AI research papers. For example: Attention Is All You Need.
+clip_06  5 s  Four. Inference engineering, which is how AI models actually run.
+clip_07  5 s  Five. AI engineering, which is building real products with those models.
+clip_08  6 s  And you can find all of these only on fanout. Curated. Mapped. And complete.
+
+Every clip has a silent gap at head and tail (0.5-0.85 s); cut in on the first word, cut out after the last.
+Voices are Omni's own (male). Not yet voice-swapped.
+
+Stitched A-roll: senior_sauce_aroll_stitched.mp4 (42.0 s, 1080x1920, 24 fps, AAC stereo)
+Each clip trimmed to speech with 0.12 s pad in and 0.22 s pad out, 30-40 ms audio fades at the joins, re-encoded uniformly (libx264 crf 16), then concatenated.
+Cut points (s): 6.80, 14.07, 19.14, 23.10, 28.40, 32.39, 36.81

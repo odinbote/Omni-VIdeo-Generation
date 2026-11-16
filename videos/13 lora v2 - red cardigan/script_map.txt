@@ -1,0 +1,16 @@
+LoRA RED - clip map (red cardigan, fireplace room; same first frame; pen-thin handle geometry; mic stays in one hand; no counting; no on-screen text; energetic hook; fast pace)
+
+clip_01  5 s  Every engineer who's touched AI has seen the word LoRA.
+clip_02  5 s  It's how you fine-tune a huge model on one GPU.
+clip_03  5 s  It rests on one idea, and most engineers can't say what it is.
+clip_04  8 s  Here's how it works. A model is a huge table of numbers. Teaching it something new normally means changing every single one.   (take b; take a had no tail gap)
+clip_05  6 s  LoRA says don't touch the table. Write a few numbers down the side, a few along the top, and multiply.
+clip_06  5 s  Down the side, one and two. Along the top, three and four.
+clip_07  6 s  One times three, one times four, two times three, two times four. Three, four, six, eight.
+clip_08  7 s  Four numbers filled the whole table. At full size, a couple of thousand numbers do the work of a million. That's LoRA.
+clip_09  6 s  The scary-looking formulas in these papers break down like this, into a tiny example you can do by hand.
+clip_10  5 s  That's how they're taught on fanout. Curated, mapped, and complete.
+
+Rejected takes in "rejected takes/". Stitched A-roll: lora_red_aroll_stitched.mp4
+Each clip trimmed to speech (0.12 s pad in, 0.22 s pad out), re-encoded uniformly (libx264 crf 16, 24 fps, AAC), concatenated.
+Cut points (s): 3.71, 8.21, 12.59, 19.84, 25.25, 29.25, 34.71, 41.27, 46.48

@@ -1,0 +1,14 @@
+Senior sauce RED - clip map (presenter: red cardigan, fireplace room; same first frame for all clips; mic never changes hands)
+
+clip_01  8 s  I'm about to reveal some sauce for engineers that's not out there. This is all you need to know to actually become a senior engineer.   (hushed, sneaky)
+clip_02  8 s  I searched YouTube. I read a bunch of blogs. I even asked a few senior engineers. And I found out what you actually need to learn.   (starts hushed, opens up)
+clip_03  6 s  One. System design. That's how apps like Netflix and Uber handle millions of people.
+clip_04  5 s  Two. The math behind machine learning, starting from the very basics.
+clip_05  6 s  Three. The famous AI research papers. For example: Attention Is All You Need.
+clip_06  5 s  Four. Inference engineering, which is how AI models actually run.
+clip_07  5 s  And five, AI engineering, which is building real products with those models.   (3rd take; takes 1-2 doubled "Five")
+clip_08  6 s  And you can find all of these only on fanout. Curated. Mapped. And complete.   (2nd take; take 1 dropped "only")
+
+Rejected takes are in "rejected takes/". Stitched A-roll: senior_sauce_red_aroll_stitched.mp4
+Each clip trimmed to speech (0.12 s pad in, 0.22 s pad out), re-encoded uniformly (libx264 crf 16, 24 fps, AAC), concatenated.
+Cut points (s): 7.29, 14.50, 19.46, 23.42, 28.96, 32.96, 37.33

@@ -1,0 +1,14 @@
+Doomscroll RED - clip map (presenter: red cardigan, fireplace room; same first frame for all clips; mic stays in one hand)
+
+clip_01  5 s  If you're an engineer scrolling reels before bed, this is for you.   (hushed, sneaky; take d)
+clip_02  8 s  I started doing one or two modules on fanout every day before I hit the bed, and I'm actually starting to get AI engineering.   (starts hushed, opens up)
+clip_03  8 s  A few weeks ago, I couldn't have told you how a chatbot answers from your company's own documents. Now I can explain it.   (take c; takes a/b had a mic handover, take a also dropped "bot")
+clip_04  5 s  And also actually build production grade AI products all by myself.
+clip_05  7 s  I feel like an AI engineer already, and like I can build on top of this technology very comfortably.
+clip_06  5 s  So tonight, try swapping doomscrolling for one module on fanout.
+clip_07  5 s  And you'll feel the difference yourself. Curated. Mapped. And complete.   (take b; take a had a mic handover)
+
+Rejected takes in "rejected takes/". Stitched A-roll: doomscroll_red_aroll_stitched.mp4 (37.1 s)
+Each clip trimmed to speech (0.12 s pad in, 0.22 s pad out), re-encoded uniformly (libx264 crf 16, 24 fps, AAC), concatenated.
+Cut points (s): 3.83, 11.45, 18.45, 22.33, 28.33, 32.41
+Lesson: this first frame has both hands on screen-left, so Omni sometimes hands the mic over; the "HAND MAP" paragraph in doom_red_spec.json fixed it.

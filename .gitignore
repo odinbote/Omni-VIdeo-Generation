@@ -1,0 +1,6 @@
+.env
+.DS_Store
+*_src.wav
+*_voice.wav
+*_voice.mp3
+__pycache__/

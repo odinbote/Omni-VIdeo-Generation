@@ -1,0 +1,18 @@
+Jargon GREY - clip map (presenter: grey tee, red-lit desk; same first frame for all clips; mic stays in one hand)
+
+clip_01  4 s  RAG. Agents. MCP. Vector databases.   (take b; take a dropped 'databases')
+clip_02  7 s  Every week there's a new AI word, and I had no idea what this stack even was, or where to start.
+clip_03  5 s  I build normal software all day. And suddenly every meeting is about AI.
+clip_04  4 s  Then someone explained it to me without the jargon.
+clip_05  5 s  RAG just means looking it up in your documents first, then answering.   (take b; take a failed at OpenRouter)
+clip_06  6 s  An agent is just a model that can use your tools, in a loop, until the job is done.
+clip_07  5 s  Meaning it's not as hard as it sounds. It's a few simple systems.   (take b; take a failed)
+clip_08  4 s  This is how fanout teaches AI engineering.
+clip_09  8 s  Every lesson breaks one of these concepts down in a way you'll actually understand, in the order that makes it easy to learn.   (take b; take a failed)
+clip_10  6 s  It's wild to me how far ahead I already feel. And I'm seeing it in my work.
+clip_11  5 s  Try a few modules. There's no better way to learn AI engineering.   (take c; take a had a stray 'Okay', take b failed)
+
+Rejected takes in "rejected takes/". Stitched A-roll: jargon_grey_aroll_stitched.mp4
+Each clip trimmed to speech (0.12 s pad in, 0.22 s pad out), re-encoded uniformly (libx264 crf 16, 24 fps, AAC), concatenated.
+Cut points (s): 5.02, 11.31, 15.78, 18.61, 22.69, 27.77, 31.94, 34.65, 41.78, 46.45
+Note: clip_01 (take b) has no silent head gap; 'Rag' starts at 0.0 s, so the stitch keeps it from frame zero.

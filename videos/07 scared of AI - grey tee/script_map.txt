@@ -1,0 +1,16 @@
+Scare GREY - clip map (grey tee, red-lit desk; same first frame for all clips; mic stays in one hand; energetic hook; no finger counting; no on-screen text)
+
+clip_01  7 s  I've been a software engineer for four years, and AI is honestly starting to scare me a little.
+clip_02  6 s  Not because it writes code, but because I couldn't explain the code it wrote for me.
+clip_03  6 s  Last month, a senior engineer looked at my code and asked why I built it that way.
+clip_04  4 s  And all I could say was: the AI suggested it.   (take b; take a dropped 'it')
+clip_05  8 s  And it's not just me. Even Amazon now needs a senior engineer to approve AI-written code from junior and mid-level engineers before it goes live.
+clip_06  5 s  So I stopped just prompting and started learning what's underneath.
+clip_07  4 s  How apps like Netflix and Uber handle millions of users.
+clip_08  5 s  And how AI models actually work, and why they get slow and expensive.
+clip_09  5 s  I'm learning all of it on fanout, in order, from the basics up.
+clip_10  4 s  Curated, mapped, and complete.   (take b; take a had burned-in captions)
+
+Rejected takes in "rejected takes/". Stitched A-roll: scare_grey_aroll_stitched.mp4
+Each clip trimmed to speech (0.12 s pad in, 0.22 s pad out), re-encoded uniformly (libx264 crf 16, 24 fps, AAC), concatenated.
+Cut points (s): 6.00, 10.92, 15.50, 19.38, 26.51, 30.30, 33.71, 38.09, 42.51

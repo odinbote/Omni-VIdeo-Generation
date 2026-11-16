@@ -1,0 +1,19 @@
+Insta RED - clip map (red cardigan, fireplace room; same first frame for all clips; mic stays in one hand; energetic hook; fast pace; no finger counting; no on-screen text)
+
+clip_01  6 s  If you're an engineer whose mind went blank when the interviewer said 'design Instagram', here's where you start.   (take b; take a had burned-in captions)
+clip_02  7 s  Not with the database. With three questions. Who uses it, how many of them, and what do they do most.
+clip_03  6 s  Then you draw three boxes. Phone, server, database. That's a working Instagram for a hundred people.
+clip_04  6 s  Now you break it on purpose. Ten million people open the app at once, and the database falls over.   (take c; a clipped start, b two hands on mic)
+clip_05  7 s  So you keep a copy of the popular photos closer to the phone. That's a cache, and now you know why it's there.
+clip_06  6 s  Every piece in a big system got added because something broke without it. Say what breaks, add the piece.
+clip_07  8 s  Fanout teaches system design exactly like that. One piece at a time, each added because something broke, in the order that makes it easy.   (take b; take a two hands on mic at the end)
+clip_08  4 s  Try a few modules. There's no better way to learn system design.   (take c; a stray 'Look', b two hands on mic)
+clip_09  4 s  Curated, mapped, and complete.
+
+Rejected takes in "rejected takes/". Stitched A-roll: insta_red_aroll_stitched.mp4
+Each clip trimmed to speech (0.12 s pad in, 0.22 s pad out), re-encoded uniformly (libx264 crf 16, 24 fps, AAC), concatenated.
+Cut points (s): 5.38, 12.01, 17.43, 23.76, 29.97, 35.26, 42.84, 46.84
+Lesson: this presenter's free hand tends to clasp the mic at the end of a clip; add 'free hand settles to her lap, never near the mic' to closers.
+Rebuild 2026-11-16: v1 clips 1-7 and 9 lost the white mic handle (bare mic body) or let the mic float; all regenerated with a 'THE MIC OBJECT' paragraph (DJI mic on a short white handle, fist around the handle, never floats). Final takes: 01_c, 02_c, 03_b, 04_d, 05_d, 06_b, 07_c, 08_c, 09_c.
+Rebuild 2 (2026-11-16): handle thickness/length varied between clips; every clip regenerated with a 'HANDLE GEOMETRY' paragraph (slim pencil-thick white stick, fist on the bottom half, windscreen at chin height). Final takes: 01_g..05_g, 06_h1, 07_h2, 08_h2, 09_h1. Note: 'as thick as a marker pen' produced fat tubes on 3 clips; 'slim, pencil-thick, never a fat tube' fixed it.
+Rebuild 3 (2026-11-16): stick thickness still varied; clips 1,2,3,4,7 regenerated with the pen-thin wording (two takes each, thinnest clean take kept). Final takes: 01_p2, 02_p1, 03_p2, 04_p1, 05_g, 06_h1, 07_p2, 08_h2, 09_h1. Verified with a 3 fps scan of the whole file. Wording that works for this presenter is in insta_red_spec_pen_thin.json: 'slim, pencil-thick, never a fat tube' + 'as thin as a pen, never thicker than her finger'.
