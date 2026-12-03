@@ -1,0 +1,11 @@
+clip_01  (5s)  Fanout is forty percent off this Cyber Monday.
+clip_02  (5s)  If you're an engineer, this is the one to grab.
+clip_03  (5s)  Pay once, and every course is yours for life.
+clip_04  (6s)  System design, ML math, AI research, inference and AI engineering.
+clip_05  (5s)  Plus every course that comes out after.
+clip_06  (5s)  Cyber Monday only. Don't sleep on it.
+First frame: the same red-cardigan photo as the Black Friday videos, unchanged.
+
+Used takes: clip_03 = 03b (copy in takes/); clips 01, 02, 04, 05, 06 first takes.
+Rejected (in rejected takes/): 03a and 03c raised a single index finger on "Pay once" (03a also spread fingers).
+Stitched: cyber_monday_red_cardigan_aroll_stitched.mp4

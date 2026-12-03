@@ -1,0 +1,12 @@
+clip_01  (6s)  Building a robot is the easy part. Screws, motors, a 3D-printed arm.
+clip_02  (5s)  You can put one together in a weekend.
+clip_03  (5s)  Making it move is the hard part.
+clip_04  (6s)  Seeing the room, finding a path, picking something up without knocking it over.
+clip_05  (7s)  Fanout just launched its robotics archive. Everything from building a robot to making it actually work.
+clip_06  (5s)  Curated, mapped and complete.
+First frame: the original photo, unchanged (soft indoor light, 1125x2000).
+Hands: both hands stay on the robot arm in every clip (gestures = moving the arm), mic stays clipped to his collar.
+
+Used takes: clip_01 = 01b (copy in takes/, spare 01c); clips 02-06 first takes.
+Rejected (in rejected takes/): 01a swallowed the final M of "arm".
+Stitched: robotics_archive_red_tshirt_aroll_stitched.mp4

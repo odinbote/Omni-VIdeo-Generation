@@ -1,0 +1,16 @@
+clip_01  (5s)  Engineers, this is your last chance to be the best.     take 01b
+clip_02  (5s)  Fanout is forty percent off this Cyber Monday.          take 02b (American)
+clip_03  (5s)  Pay once, and every course is yours for life.           take 03b
+clip_04  (6s)  System design, ML math, AI research, inference and AI engineering.  first take (American)
+clip_05  (5s)  Plus every course that comes out after.                 take 05b
+clip_06  (5s)  Cyber Monday only.                                      take 06b
+First frame: the original photo, unchanged.
+
+ACCENT PROBLEM: Omni gives this presenter an Australian (or British) accent in 14 of 16 takes, even with a
+strong "General American, rhotic, never Australian" lock. Removing the green exit sign from the frame did not help
+(test in "nosign test/"). Only 02b and 04 came out American.
+Fix: ElevenLabs speech-to-speech on all six clips with one American male voice (keeps timing, so lip sync holds),
+tools/omni_el_swap.py. Needs the ElevenLabs key with Speech to Speech permission (not stored on disk).
+
+Preview with the current voices: PREVIEW_australian_voice_stitched.mp4
+Rejected (in rejected takes/): 01a-03a, 05a, 06a and all "c" takes for accent; 03c also thumbs-up shape.

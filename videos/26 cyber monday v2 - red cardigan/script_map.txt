@@ -1,0 +1,8 @@
+clip_01  (5s)  Fanout is forty percent off this Cyber Monday.            [reused from "cyber monday red cardigan"]
+clip_02  (5s)  If you're an engineer, this is the one to grab.           [reused]
+clip_03  (5s)  Pay once, and every course is yours for life.             [reused, take 03b]
+clip_04  (6s)  System design, ML math, AI research, inference and AI engineering.  [reused]
+clip_05  (5s)  Plus every course that comes out after.                   [reused]
+clip_06  (5s)  Cyber Monday only. Don't miss the chance.                 [new, take 06a; spare 06b in takes/]
+First frame: the same red-cardigan photo, unchanged.
+Stitched: cyber_monday_v2_red_cardigan_aroll_stitched.mp4

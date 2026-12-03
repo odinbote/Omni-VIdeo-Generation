@@ -1,0 +1,9 @@
+clip_01  (5s)  Engineers, becoming a senior engineer just got forty percent cheaper.   take 01b
+clip_02  (5s)  It's Cyber Monday on Fanout.                                            take 02a
+clip_03  (5s)  One payment, and every course is yours for life.                        take 03a
+clip_04  (5s)  Every one out now, and every one that comes after.                      take 04a
+clip_05  (5s)  Don't miss the chance.                                                  take 05a
+First frame: the red-cardigan photo (no new photo was given with this script).
+Two takes per line were generated; spares in takes/. Rejected: 03b (Indian accent).
+Stitch trim: clip_05 kept to 2.95 s (+0.22) so the smile holds after "chance".
+Stitched: senior_cheaper_cyber_monday_aroll_stitched.mp4

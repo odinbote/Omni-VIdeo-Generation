@@ -1,0 +1,9 @@
+clip_01  (5s)  Engineers, this is your last chance to be the best.        [new, take 01a; spare 01b in takes/]
+clip_02  (5s)  Fanout is forty percent off this Cyber Monday.             [reused: clip_01 of "cyber monday red cardigan"]
+clip_03  (5s)  Pay once, and every course is yours for life.              [reused, take 03b]
+clip_04  (6s)  System design, ML math, AI research, inference and AI engineering.  [reused]
+clip_05  (5s)  Plus every course that comes out after.                    [reused]
+clip_06  (5s)  Cyber Monday only.                                         [new, take 06a; spare 06b in takes/]
+First frame: the same red-cardigan photo (no new photo was given with this script).
+Stitched: last_chance_cyber_monday_aroll_stitched.mp4
+Stitch trim: clip_06 ends at 2.9 s (+0.22 s) so the smile holds about 0.8 s after 'only'.

@@ -1,0 +1,10 @@
+clip_01  (5s)  Fanout is giving forty percent off this Black Friday.
+clip_02  (6s)  This is the ultimate opportunity for engineers who freeze in system design interviews.
+clip_03  (5s)  Every subject is mapped in the order that makes it easy to learn.
+clip_04  (5s)  Try a few modules. There's no better time to start.
+First frame: the same red-cardigan photo as the first Black Friday video, unchanged.
+
+Used takes: clip_01 = 01b (free hand drops out of frame, excitement in the face); clips 02, 03 first takes;
+clip_04 reused from "black friday red cardigan" (its approved take 04b, identical line and photo).
+Rejected (in rejected takes/): 01a free hand closed around the mic stick; 01c added a stray word ("teeny") and splayed fingers.
+Stitched: black_friday_v2_red_cardigan_aroll_stitched.mp4

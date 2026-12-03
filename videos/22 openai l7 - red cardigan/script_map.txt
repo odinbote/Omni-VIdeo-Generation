@@ -1,0 +1,12 @@
+clip_01  (5s)  Everything an OpenAI L7 engineer knows, mapped in one place.
+clip_02  (5s)  And this Black Friday, it's forty percent off.
+clip_03  (6s)  System design, ML math, the famous AI papers, inference and AI engineering.
+clip_04  (5s)  All in the order that makes it easy to learn.
+clip_05  (6s)  That's Fanout. Try a few modules. Curated, mapped and complete.
+First frame: the same red-cardigan photo as the Black Friday videos, unchanged.
+
+Used takes: clip_05 = 05d (copy in takes/, spares 05b and 05e); clips 01-04 first takes.
+Clips 1, 2, 3 and the end of 5: free hand drops out of frame, expression carries the energy (stops the free hand reaching for the mic and stops counting on the list lines).
+Rejected (in rejected takes/): 05a spread-finger flick on "a few"; 05c mic moved into the other hand at the end.
+Stitch trims: clip_03 ends at 5.62 s (cuts a mouth click after "engineering"); clip_05 kept to 6.00 s so "complete" lands fully.
+Stitched: openai_l7_red_cardigan_aroll_stitched.mp4

@@ -1,0 +1,9 @@
+clip_01  (5s)  Everything you need to become a senior engineer, mapped in one place.   [new, take 01a]
+clip_02  (5s)  And this Black Friday, it's forty percent off.                          [reused from "openai l7 red cardigan"]
+clip_03  (6s)  System design, ML math, the famous AI papers, inference and AI engineering.  [reused]
+clip_04  (5s)  All in the order that makes it easy to learn.                           [reused]
+clip_05  (6s)  That's Fanout. Try a few modules. Curated, mapped and complete.         [reused, take 05d]
+First frame: the same red-cardigan photo (no new photo was given with this script).
+Spare: takes/clip_01b.mp4 (also clean).
+Stitch trims: clip_03 ends at 5.62 s (mouth click), clip_05 kept to 6.00 s.
+Stitched: senior_engineer_red_cardigan_aroll_stitched.mp4
