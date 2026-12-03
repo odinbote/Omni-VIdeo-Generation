@@ -20,6 +20,8 @@ for i,nm in enumerate(names,1):
         if start>0.0: break
     ov=dict(kv.split('=') for kv in os.environ.get('START_OVERRIDE','').split(',') if kv)
     if nm in ov: start=float(ov[nm])
+    ev_=dict(kv.split('=') for kv in os.environ.get('END_OVERRIDE','').split(',') if kv)
+    if nm in ev_: end=float(ev_[nm])
     a=max(0,start-PAD_IN); b=min(D,end+PAD_OUT)
     out=f"seg_{i:02d}.mp4"
     run([FF,"-v","error","-y","-ss",f"{a:.3f}","-to",f"{b:.3f}","-i",p,"-c:v","libx264","-preset","medium","-crf","16","-pix_fmt","yuv420p","-r","24",

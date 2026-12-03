@@ -4,7 +4,7 @@ from PIL import Image
 spec=json.load(open(sys.argv[1])); key=os.environ["OPENROUTER_API_KEY"]
 only=set(sys.argv[2].split(",")) if len(sys.argv)>2 else None
 od=spec["outdir"]; os.makedirs(od,exist_ok=True)
-Image.open(spec["frame"]).convert("RGB").save(f"{od}/first_frame.jpg",quality=92)
+Image.open(spec["frame"]).convert("RGB").save(f"{od}/first_frame.jpg",quality=97,subsampling=0)
 b64=base64.b64encode(open(f"{od}/first_frame.jpg","rb").read()).decode()
 jobs={}
 for c in spec["clips"]:

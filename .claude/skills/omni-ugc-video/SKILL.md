@@ -28,3 +28,10 @@ Keys: `OPENROUTER_API_KEY` (workspace guardrail must allow `google/gemini-omni-1
 ## What to expect
 
 About one take in six fails a check on first pass. Omni's pace tops out at medium; whispering becomes a hushed manner. Cost about $0.10 per second of 1080p video; a 50 s set runs $5-10 with retakes. Read LESSONS.md before writing a new spec.
+
+## Added after sets 14-29
+
+- Check the accent on the first batch (`python3 tools/tailcheck.py clip.mp3 "Name the accent."`). Omni can ignore an American-accent instruction for some faces.
+- When the free hand starts near the lens or the mic, or the line contains "one" or a list, use the "drops out of the bottom of the frame" wording from `videos/25*/specs/cm_spec.json`.
+- For a photo with hard sun, run `tools/relight_frame.py` and then `tools/detail_transplant.py` before generating.
+- `END_OVERRIDE="clip_06=2.9"` sets a clip's end by hand when background sound fools the trimmer.

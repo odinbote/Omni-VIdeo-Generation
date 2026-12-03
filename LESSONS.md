@@ -31,3 +31,23 @@ Every item below cost at least one retake. The fixes are prompt wording; the exa
 - The OpenRouter workspace guardrail can be switched off for Omni by the workspace owner; when it is, every job returns a 404 "model-ignored-by-guardrail". Veo 3.1 on the same key is a fallback that will not match Omni's look.
 - Passing the first frame also as the last frame locks the pose but makes the model drop words to get back to it. Not used.
 - ElevenLabs speech-to-speech keeps word timing within ~20 ms, so lip sync survives; the key needs the Speech to Speech scope.
+
+# Lessons from sets 14-29
+
+## Accent
+- **Omni can take the accent from the presenter's face.** The ginger office man (set 28) came out Australian or British in most takes, even with a long General American lock in the prompt. Removing the Australian-style exit sign from the first frame did not help. Check the accent on the first batch. The untested next step for set 28 is an ElevenLabs speech-to-speech swap.
+
+## Free hand
+- **First frame with the free hand reaching at the lens** (red cardigan): the hand tends to come back and close around the mic stick. What held: "The free hand drops straight down out of the bottom of the frame at the very start and stays out of frame, resting in her lap, for the entire clip". The cost is fewer hand gestures.
+- **A raised index finger on "one", "once" or "a few"** appears even when the prompt forbids it. Dropping the hand out of frame fixes it most of the time, not always.
+- **Spread five-finger palms** read as "five". Ask for a palm-up offer "with all fingers pressed together", low in the frame.
+- **Both hands on a prop** (robot arm, set 24) removes finger counting altogether.
+
+## Picture
+- **Hard golden sun in the first frame looks like AI in the video.** Relight to soft window light at 4K (`tools/relight_frame.py`), then put the photo's fine detail back (`tools/detail_transplant.py`), because the relight smooths skin.
+- **The camera can reframe mid-clip** and change the room and the mic. Fix: a CAMERA AND FRAMING paragraph, "no zoom in, no crop, no reframing, no tilt down, no cut".
+
+## Checking
+- Gemini 2.5 Pro (`tools/tailcheck.py`) hears dropped word endings that 2.5 Flash misses, but its answers vary between runs for "is this word cut off" and for accents. Ask more than once, and listen before publishing.
+- Background sound (a fireplace, a workshop) can make the stitcher think speech is still going. Use `END_OVERRIDE="clip_06=2.9"` to set the end of a clip by hand.
+- "User location is not supported" (HTTP 400) came up on single jobs. Resubmitting worked.

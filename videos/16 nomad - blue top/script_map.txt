@@ -1,0 +1,12 @@
+clip_01  (6s)  If you're a digital nomad shipping SaaS products from somewhere in Southeast Asia, this is for you.
+clip_02  (6s)  I ship during the day, and every night I do one or two modules of AI engineering on Fanout.
+clip_03  (7s)  A few weeks ago, every customer wanted AI features. I was just gluing an API onto my app and hoping it worked.
+clip_04  (7s)  Now I actually get it. I know how to make a support bot answer from my own docs instead of making stuff up.
+clip_05  (7s)  And I know why my AI bill was so high, and what to change so it runs faster and costs less.
+clip_06  (6s)  I feel like I can build real AI into my products now, not just bolt it on.
+clip_07  (6s)  So if you're shipping solo out here, swap one night of scrolling for one module on Fanout.
+clip_08  (5s)  You'll feel the difference yourself. Curated, mapped and complete.
+First frame: relit_a.png (soft-daylight relight of original_frame.webp)
+
+Used takes: clip_05 = clip_05b, clip_07 = clip_07c (others in takes/, failures in rejected takes/)
+Stitched: nomad_blue_top_aroll_stitched.mp4

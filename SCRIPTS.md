@@ -93,3 +93,58 @@ Curated, mapped & complete.
 
 ## Standing brief (pasted with every script)
 Break into clip sentences. Don't generate fully in one go: generate max 8 sec clips, stitched later. Tonality fast and crisp. Initial part energetic/excited (earlier sets: sneaky whispering). Strict rule: never pass the mic from hand to hand; no finger counting unless a number is spoken. Proper hand gestures, handheld feel, slight shake, candid, soft window light, human expressions.
+
+# Added 18 November to 3 December 2026
+
+Same standing brief for all of these.
+
+## Digital nomad (sets 14-19)
+If you're a digital nomad shipping SaaS products from somewhere in Southeast Asia, this is for you.
+I ship during the day, and every night I do one or two modules of AI engineering on Fanout.
+A few weeks ago, every customer wanted AI features. I was just gluing an API onto my app and hoping it worked.
+Now I actually get it. I know how to make a support bot answer from my own docs instead of making stuff up.
+And I know why my AI bill was so high, and what to change so it runs faster and costs less.
+I feel like I can build real AI into my products now, not just bolt it on.
+So if you're shipping solo out here, swap one night of scrolling for one module on Fanout.
+You'll feel the difference yourself.
+Curated, mapped & complete.
+
+## Black Friday (set 20)
+If you're an engineer who keeps putting off system design or AI, this is your sign.
+Fanout is forty percent off this Black Friday. Every subject mapped in the order that makes it easy to learn.
+Try a few modules. There's no better time to start.
+
+## Black Friday v2 (set 21)
+Fanout is giving forty percent off this Black Friday. This is the ultimate opportunity for engineers who freeze in system design interviews.
+Every subject is mapped in the order that makes it easy to learn.
+Try a few modules. There's no better time to start.
+
+## OpenAI L7 (set 22)
+Everything an OpenAI L7 engineer knows, mapped in one place. And this Black Friday, it's forty percent off.
+System design, ML math, the famous AI papers, inference and AI engineering. All in the order that makes it easy to learn.
+That's Fanout. Try a few modules.
+Curated, mapped & complete.
+
+## Senior engineer (set 23)
+Everything you need to become a senior engineer, mapped in one place. The rest is the OpenAI L7 script.
+
+## Robotics archive (set 24)
+Building a robot is the easy part. Screws, motors, a 3D-printed arm. You can put one together in a weekend.
+Making it move is the hard part. Seeing the room, finding a path, picking something up without knocking it over.
+Fanout just launched its robotics archive. Everything from building a robot to making it actually work.
+Curated, mapped & complete.
+
+## Cyber Monday (sets 25-26)
+Fanout is forty percent off this Cyber Monday. If you're an engineer, this is the one to grab.
+Pay once, and every course is yours for life. System design, ML math, AI research, inference and AI engineering. Plus every course that comes out after.
+Cyber Monday only. Don't sleep on it. (Set 26 ends: Don't miss the chance.)
+
+## Last chance Cyber Monday (sets 27-28)
+Engineers, this is your last chance to be the best. Fanout is forty percent off this Cyber Monday.
+Pay once, and every course is yours for life. System design, ML math, AI research, inference and AI engineering. Plus every course that comes out after.
+Cyber Monday only.
+
+## Senior, forty percent cheaper (set 29)
+Engineers, becoming a senior engineer just got forty percent cheaper.
+It's Cyber Monday on Fanout. One payment, and every course is yours for life. Every one out now, and every one that comes after.
+Don't miss the chance.
