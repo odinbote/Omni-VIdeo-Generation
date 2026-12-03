@@ -1,0 +1,11 @@
+clip_01  (6s)  If you're an engineer who keeps putting off system design or AI, this is your sign.
+clip_02  (5s)  Fanout is forty percent off this Black Friday.
+clip_03  (5s)  Every subject mapped in the order that makes it easy to learn.
+clip_04  (5s)  Try a few modules. There's no better time to start.
+First frame: the original photo, unchanged (soft lamp light, 1125x2000), saved at JPEG q97.
+Hand map: mic on a white stick in the fist just left of centre; free hand starts blurred in the foreground at the lower left.
+
+Used takes: clip_02 = 02c, clip_04 = 04b (copies in takes/); clips 01 and 03 first takes.
+Rejected (in rejected takes/): 02a free hand closed around the mic stick (two hands on the mic); 02b burned captions and garbled "Fanout"; 04c repeated "to start".
+Spare in takes/: 04a, clean but with a soft final T on "start".
+Stitched: black_friday_red_cardigan_aroll_stitched.mp4
